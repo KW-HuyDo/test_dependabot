@@ -19,7 +19,7 @@ jobs:
           fetch-depth: 0
 
       - name: Prepare micromamba env
-        uses: mamba-org/setup-micromamba@v2
+        uses: mamba-org/setup-micromamba@v3
         with:
           environment-file: env-dev.yaml
           cache-environment: true
